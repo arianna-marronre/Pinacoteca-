@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+:root {
+  --background: #fdfbf7; /* Off-white canvas */
+  --foreground: #1c2e4a; /* Midnight blue text */
+  --primary: #1c2e4a; /* Starry Night Blue */
+  --secondary: #eeb902; /* Sunflower Yellow */
+  --accent: #4b6e28; /* Cypress Green */
+  --muted: #8b9bb4; /* Muted Blue */
+  --card: #ffffff;
+  --card-foreground: #1c2e4a;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-secondary: var(--secondary);
+  --color-accent: var(--accent);
+  --color-muted: var(--muted);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0f1729; /* Darker blue */
+    --foreground: #ededed;
+    --primary: #eeb902; /* Yellow pops on dark */
+    --secondary: #1c2e4a;
+    --card: #1e293b;
+    --card-foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans, system-ui, sans-serif);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-serif, "Georgia", serif); /* Serif for headings like a museum */
+}
